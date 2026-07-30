@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bilingual, offline Blockly Games course with portable student progress.">
+  <title>Blockly Games Classroom</title>
+  <link rel="icon" href="games/en/favicon.ico">
+  <link rel="stylesheet" href="assets/dashboard.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-cluster">
+      <a class="hub-back" href="../index.html">← CT Practice</a>
+      <a class="brand" href="index.html" aria-label="Blockly Games home">
+        <span class="brand-blocks" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>Blockly Games</span>
+        <span class="edit">2</span>
+      </a>
+    </div>
+
+    <section class="overall-progress" aria-labelledby="progressLabel">
+      <div class="progress-copy">
+        <span id="progressLabel" data-i18n="overallProgress">Overall progress</span>
+        <strong id="overallPercent">0%</strong>
+      </div>
+      <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <span id="overallBar"></span>
+      </div>
+      <small id="overallLevels">0 / 60 levels</small>
+    </section>
+
+    <nav class="top-actions" aria-label="Progress and language controls">
+      <button class="toolbar-button primary" id="saveButton" type="button">
+        <span aria-hidden="true">↓</span><span data-i18n="save">Save</span>
+      </button>
+      <button class="toolbar-button" id="loadButton" type="button">
+        <span aria-hidden="true">↑</span><span data-i18n="load">Load</span>
+      </button>
+      <div class="language-toggle" role="group" aria-label="Language">
+        <button type="button" data-language="en" aria-pressed="true">EN</button>
+        <button type="button" data-language="vi" aria-pressed="false">VI</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div>
+        <p class="eyebrow" data-i18n="eyebrow">Learn programming by playing</p>
+        <h1 data-i18n="headline">Choose a game. Start building.</h1>
+        <p class="intro-copy" data-i18n="intro">Solve visual programming challenges at your own pace.</p>
+      </div>
+      <div class="course-facts" aria-label="Course summary">
+        <span><strong>7</strong><small data-i18n="games">games</small></span>
+        <span><strong>60</strong><small data-i18n="requiredLevels">required levels</small></span>
+      </div>
+    </section>
+
+    <section class="game-grid" id="gameGrid" aria-label="Blockly games"></section>
+  </main>
+
+  <footer>
+    <p><span data-i18n="offlineNote">Works offline. Open this file directly in a modern browser.</span></p>
+    <p><span data-i18n="attribution">Based on the open-source Blockly Games project.</span> <a href="NOTICE.md">Credits &amp; license</a></p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/progress-core.js"></script>
+  <script src="assets/dashboard.js"></script>
+</body>
+</html>

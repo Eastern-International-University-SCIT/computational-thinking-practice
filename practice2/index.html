@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Combined computational thinking logic games.">
+  <meta http-equiv="Cache-Control" content="no-store">
+  <title>Logic Games</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%230d8a82%22/><text x=%2232%22 y=%2244%22 text-anchor=%22middle%22 font-size=%2234%22 fill=%22white%22 font-family=%22Georgia,serif%22>L</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/combined.css">
+</head>
+<body>
+  <header class="combined-bar">
+    <div class="combined-brand-group">
+      <a class="hub-back" href="../index.html">← CT Practice</a>
+      <button id="combinedHomeButton" class="combined-brand" type="button" aria-label="Activities">
+        <span class="combined-mark" aria-hidden="true"></span>
+        <span>
+          <strong>Logic Games</strong>
+        </span>
+      </button>
+      <button id="combinedBackButton" class="combined-back combined-header-back" type="button">
+        <span aria-hidden="true">&lt;</span>
+        <span id="combinedBackLabel">Games</span>
+      </button>
+    </div>
+
+    <div id="combinedProgress" class="combined-progress" aria-live="polite"></div>
+
+    <div class="combined-actions">
+      <button id="combinedResetButton" class="combined-secondary" type="button">Reset all</button>
+      <div id="combinedLangToggle" class="combined-lang-toggle" aria-label="Language"></div>
+      <button id="combinedSaveButton" class="combined-primary" type="button">Save all work</button>
+      <button id="combinedLoadButton" class="combined-secondary" type="button">Load Progress</button>
+      <input id="combinedLoadInput" type="file" accept="application/json,.json" hidden>
+    </div>
+  </header>
+
+  <main class="combined-main">
+    <section id="combinedHomeScreen" class="combined-screen is-active" aria-labelledby="combinedHomeTitle">
+      <div class="combined-screen-head">
+        <div>
+          <h1 id="combinedHomeTitle">Logic Games</h1>
+        </div>
+      </div>
+
+      <div id="combinedActivityGrid" class="combined-grid"></div>
+    </section>
+
+    <section id="combinedActivityScreen" class="combined-screen" aria-label="Selected game">
+      <div id="combined-game1-host" class="combined-host"></div>
+      <div id="combined-game2-host" class="combined-host"></div>
+      <div id="combined-game3-host" class="combined-host"></div>
+    </section>
+  </main>
+
+  <div id="combinedIdentityPanel" class="combined-overlay" aria-hidden="true">
+    <div class="combined-dialog" role="dialog" aria-modal="true" aria-labelledby="combinedIdentityTitle">
+      <h2 id="combinedIdentityTitle">Student details</h2>
+      <label class="combined-field">
+        <span>Student ID</span>
+        <input id="combinedStudentId" type="text" autocomplete="off" spellcheck="false">
+      </label>
+      <label class="combined-field">
+        <span>Full name</span>
+        <input id="combinedStudentName" type="text" autocomplete="off" spellcheck="false">
+      </label>
+      <p id="combinedIdentityError" class="combined-error" hidden></p>
+      <div class="combined-dialog-actions">
+        <button id="combinedIdentityCancel" type="button">Cancel</button>
+        <button id="combinedIdentityConfirm" class="combined-primary" type="button">Save & download</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="combinedToast" class="combined-toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/templates.js"></script>
+  <script src="js/combined.js"></script>
+  <script src="js/game1.js"></script>
+  <script src="js/game2.js"></script>
+  <script src="js/game3.js"></script>
+</body>
+</html>
